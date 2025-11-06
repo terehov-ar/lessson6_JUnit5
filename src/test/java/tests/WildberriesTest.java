@@ -20,7 +20,7 @@ public class WildberriesTest {
     }
 
     @EnumSource(Language.class)
-    @ParameterizedTest
+    @ParameterizedTest(name = "При выборе языка в выпадающем списке должно отображаться лого страны при закрытом списке")
     @Tag("WEB")
     void selenideSiteShouldDisplayCorrectText(Language language) {
         open("https://www.wildberries.ru/");
